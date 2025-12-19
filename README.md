@@ -1255,6 +1255,6 @@ SOFTWARE.
 
 ---
 
-**Made with ❤️ by the SmartDesk Team**
+**Made with ❤️ by the Mirza.dev**
 
 ⭐ **Star this repo** if you find it useful!
